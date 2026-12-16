@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MediTrack - Medicine Reminder</title>
+  <link rel="stylesheet" href="style.css">
+</head><link rel="manifest" href="manifest.json">
+<body>
+  <div class="app-container">
+    <header>
+      <span class="brand">MediTrack</span>
+      <span id="status-badge" class="badge active">Active</span>
+    </header>
+
+    <h1>Medicine Reminder</h1>
+    <p class="section-label">NEXT MEDICINE</p>
+
+    <div id="medicine-card" class="medicine-card blue-theme">
+      <div class="med-title">
+        <span class="pill-icon">💊</span>
+        <span id="med-name">BLUE MEDICINE</span>
+      </div>
+      <div id="next-time" class="time-display">1:00 PM</div>
+      <p class="sub-label">Next scheduled reminder</p>
+    </div>
+
+    <div class="action-section">
+      <div class="question-row">
+        <h2>Have you taken your medicine?</h2>
+        <span id="awaiting-badge" class="badge awaiting">Awaiting confirmation</span>
+      </div>
+
+      <button id="btn-taken" class="btn primary">YES, I'VE TAKEN IT</button>
+      <button id="btn-snooze" class="btn secondary">Remind me again in 10 minutes</button>
+    </div>
+
+    <!-- Hidden until he snoozes and comes back -->
+    <div id="delay-prompt" class="delay-box hidden">
+      <p>How many minutes ago did you actually take it?</p>
+      <div class="delay-buttons">
+        <button class="delay-btn" data-mins="0">Just now (0m)</button>
+        <button class="delay-btn" data-mins="5">5 mins ago</button>
+        <button class="delay-btn" data-mins="10">10 mins ago</button>
+      </div>
+    </div>
+
+    <footer>
+      <div class="history-row">
+        <span>Last recorded medicine</span>
+        <strong id="last-med">RED</strong>
+      </div>
+      <div class="history-row">
+        <span>Last confirmed time</span>
+        <strong id="last-time">11:00 AM</strong>
+      </div>
+    </footer><div class="controls-bar">
+      <button id="btn-notify" class="mini-btn">🔔 Enable Alerts</button>
+      <button id="btn-swap-med" class="mini-btn">Swap Next: Blue/Red</button>
+      <button id="btn-reset" class="mini-btn danger">Reset Now</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

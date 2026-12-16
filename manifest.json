@@ -1,0 +1,9 @@
+{
+  "name": "MediTrack - Medicine Reminder",
+  "short_name": "MediTrack",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "description": "Alternating Blue and Red medicine tracker with a strict 2-hour gap."
+}
